@@ -63,10 +63,10 @@ nuxeo.labs.onlyoffice.jwt.secret=<the-secret>
 
 ## (Optional) Use Conversion Service
 
-Invoke the conversion service to transform between a variety of content types.  By default, the [office2pdf contribution](/nuxeo-onlyoffice-core/src/main/resources/OSGI-INF/onlyoffice-conversion-contrib.xml) will support PDF as a destination type.  See the [ONLYOFFICE Conversion API](https://api.onlyoffice.com/editors/conversionapi) for a full conversion matrix.
+Invoke the conversion service to transform between a variety of content types.  By default, the [office2pdf contribution](/nuxeo-labs-onlyoffice-core/src/main/resources/OSGI-INF/onlyoffice-conversion-contrib.xml) will support PDF as a destination type.  See the [ONLYOFFICE Conversion API](https://api.onlyoffice.com/editors/conversionapi) for a full conversion matrix.
 
 > [!WARNING]
-> Because the plugin deploys the converter, a lot of conversions use Onlyoffice (see [the contribution](/nuxeo-onlyoffice-core/src/main/resources/OSGI-INF/onlyoffice-conversion-contrib.xml)), typically the Word/Excel/OpenOffice/HTML/... -> PDF, which includes preview, typically. So, if, for example, you configure a Nuxeo application on your localhost without using Onlyoffice, see below: "Foce Using the "any2pdf" converter".
+> Because the plugin deploys the converter, a lot of conversions use Onlyoffice (see [the contribution](/nuxeo-labs-onlyoffice/src/main/resources/OSGI-INF/onlyoffice-conversion-contrib.xml)), typically the Word/Excel/OpenOffice/HTML/... -> PDF, which includes preview, typically. So, if, for example, you configure a Nuxeo application on your localhost without using Onlyoffice, see below: "Foce Using the "any2pdf" converter".
 
 ### Conversion Parameters
 
@@ -225,7 +225,7 @@ nuxeoctl mp-install /path/to/nuxeo-labs-onlyoffice-{VERSION}.zip
 This plugin is available as a package on the [Nuxeo Marketplace](https://connect.nuxeo.com/nuxeo/site/marketplace), you can just:
 
 ```bash
-nuxeoctl mp-install nuxeo-onlyoffice
+nuxeoctl mp-install nuxeo-labs-onlyoffice
 
 ```
 
